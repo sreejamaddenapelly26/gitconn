@@ -1,4 +1,4 @@
 a=100
-b=200
+b=2.2
 sum=a+b
 print(sum)
